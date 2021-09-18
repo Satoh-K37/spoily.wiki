@@ -1,1 +1,7 @@
-Welcome to the pamper wiki!
+Welcome to the spoily wiki!
+
+
+[Github運用ルール]()
+
+[色]()
+
