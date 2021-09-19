@@ -15,7 +15,7 @@
 | step_content5 | string | 調理手順その5。NUllもOK |
 | step_content6 | string | 調理手順その6。NUllもOK |
 | cooking_point | string | 調理のポイント。NUllもOK |
-| user_id | bigInteger | レシピを投稿したユーザーのID |
+| user_id | bigInteger | レシピを投稿したユーザーのID。外部キー制約 |
 | created_at | data | 作成日時 |
 | updated_at | data | 更新日時 |
 
