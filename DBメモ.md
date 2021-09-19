@@ -16,9 +16,13 @@
 | step_content6 | string | 調理手順その6。NUllもOK |
 | cooking_point | string | 調理のポイント。NUllもOK |
 | user_id | bigInteger | レシピを投稿したユーザーのID |
-| created_at | datatime | 作成日時 |
-| updated_at | datatime | 更新日時 |
+| created_at | data | 作成日時 |
+| updated_at | data | 更新日時 |
 
+**中間テーブルを使うか迷っている**
+* cookingtime_id: bigInteger
+* category_id: int 
+> $table->enum('level', ['easy', 'hard']); ENUMカラムでやれそうだけど、調理時間なんかにテーブルを設けていいもんなのか迷いどころではある
 
 ## User
 
