@@ -1,4 +1,4 @@
-## Recipes
+## recipes
 
 | カラム名 | 属性 | 役割 |
 | ---- | ---- | ---- |
@@ -24,12 +24,22 @@
 * category_id: int 
 > $table->enum('level', ['easy', 'hard']); ENUMカラムでやれそうだけど、調理時間なんかにテーブルを設けていいもんなのか迷いどころではある
 
-## User
+## users
 
 | カラム名 | 属性 | 役割 |
 | ---- | ---- | ---- |
-| Text | Text | Text |
-| Text | Text | Text |
+| id | bigInteger/unsigned（整数カラムを符号なしに設定(MySQL)）| ユーザーを識別するID |
+| name | string/unique(ユニーク制約) | ユーザー名|
+| email | string/unique(ユニーク制約) | メールアドレス |
+| email_verified_at | data | あとで調べる |
+| password | string/nullable（null許容） | パスワード |
+| profile_image | string/nullable（null許容） | プロフィールアイコン画像 |
+| self_introduction | text/nullable（null許容） | 自己紹介 |
+| rememberToken | 最大100文字の文字列/nullable（null許容）| このカラムに値があると時間が経っても自動的にログアウトされない |
+| created_at | data | 作成日時 |
+| updated_at | data | 更新日時 |
+
+
 
 
 ## 
