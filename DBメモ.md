@@ -5,8 +5,8 @@
 | id | bigInteger | 投稿のID |
 | recipe_title | string | レシピのタイトル。NOT NULL |
 | content | text | レシピに対する思いを自由に書けるフリースペース。　NOT NULL |
-| serving | bigInteger | 何人分かを示す。1〜10人前までを選択可能 |
-| ingredient | string/nullable（null許容 |レシピに必要な材料を記入。NullもOK|
+| serving | bigInteger | 何人分かを示す。1〜10人前までを選択可能　NOT NULL |
+| ingredient | string/nullable（null許容 |レシピに必要な材料を記入。NOT NULL|
 | seasoning | string/nullable（null許容 | レシピに必要な調味料を記入する。NUllもOK |
 | step_content | string/nullable（null許容） | 調理手順その１。NUllもOK |
 | step_content2 | string/nullable（null許容 | 調理手順その2。NUllもOK|
