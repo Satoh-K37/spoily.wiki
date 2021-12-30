@@ -3,7 +3,7 @@
 
 [GitHub Flowとは](https://qiita.com/tatane616/items/aec00cdc1b659761cf88)
 
-### コミット時のPrefixルール
+## コミット時のPrefixルール
 * feat: 新しい機能など
 * fix: バグの修正
 * docs: ドキュメントのみの変更
@@ -14,7 +14,7 @@
 * chore: ビルド、補助ツール、ライブラリ関連
 * close: issueを閉じるとき
 
-### コマンド
+## コマンド
 **`git log --graph --oneline`**
 > Githubの履歴をグラッフィックで見れるコマンド
 
@@ -22,8 +22,9 @@
 > 強制的にPushする
 
 
-### 参考サイト
-**`git rebaseに関するサイト`**
-[ git rebase -i でコミットをまとめて履歴を綺麗にしよう！](https://www-creators.com/archives/2850)
-
-
+## 参考サイト
+### git rebaseに関するサイト
+* [ git rebase -i でコミットをまとめて履歴を綺麗にしよう！](https://www-creators.com/archives/2850)
+* [Git コマンドリファレンス「git-rabase」](https://tracpath.com/docs/git-rebase/)
+* [【Git】プルリクエスト前に複数のコミットを1つにまとめてコミットログを読みやすくする](https://qiita.com/y_u_i_c_h_i/items/4a1a005ee1ebff97379d)
+* [git rebase についてまとめてみた](https://qiita.com/KTakata/items/d33185fc0457c08654a5)
