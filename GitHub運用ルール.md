@@ -22,6 +22,16 @@
 > 強制的にPushする
 
 
+## ブランチの運用
+main->本番環境に対応するブランチ
+feature->開発用ブランチ
+
+featureブランチは原則的にmainブランチにmergeしたら消す。
+ただし、現在作業中のブランチの一つ前のブランチは一応残しておく。
+
+main、作業中のfeatureブランチ、一つ前のfeatureブランチ。
+
+
 ## 参考サイト
 ### git rebaseに関するサイト
 * [ git rebase -i でコミットをまとめて履歴を綺麗にしよう！](https://www-creators.com/archives/2850)
