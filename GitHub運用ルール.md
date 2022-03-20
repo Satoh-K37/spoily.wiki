@@ -2,7 +2,7 @@
 
 
 * [GitHub Flowとは](https://qiita.com/tatane616/items/aec00cdc1b659761cf88)
-* [【Git】ブランチの命名規則を調べてたらIssueドリブン開発という存在を知った](https://qiita.com/c6tower/items/fe2aa4ecb78bef69928f)
+* [GitHub Issueを用いた開発手順](https://zenn.dev/ogakuzuko/articles/2250f7c7331106)
 
 ## コミット時のPrefixルール
 * feat: 新しい機能など
