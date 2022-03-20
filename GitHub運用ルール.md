@@ -1,7 +1,8 @@
 下記の記事を参考に**GitHub Flow**を採用
 
 
-[GitHub Flowとは](https://qiita.com/tatane616/items/aec00cdc1b659761cf88)
+* [GitHub Flowとは](https://qiita.com/tatane616/items/aec00cdc1b659761cf88)
+* [【Git】ブランチの命名規則を調べてたらIssueドリブン開発という存在を知った](https://qiita.com/c6tower/items/fe2aa4ecb78bef69928f)
 
 ## コミット時のPrefixルール
 * feat: 新しい機能など
