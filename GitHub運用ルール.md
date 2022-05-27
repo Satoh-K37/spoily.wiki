@@ -41,3 +41,4 @@ main、作業中のfeatureブランチ、一つ前のfeatureブランチ。
 * [git rebase についてまとめてみた](https://qiita.com/KTakata/items/d33185fc0457c08654a5)
 ### イラスト等
 * [Aboutページで使ったイラストサイト様](https://undraw.co/illustrations)
+* [アイコン](http://flat-icon-design.com/?tag=%E5%8B%95%E7%89%A9&paged=2)
